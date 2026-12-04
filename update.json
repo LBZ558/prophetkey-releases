@@ -1,20 +1,22 @@
 {
-  "version": "1.4.0",
-  "pub_date": "2026-12-04T02:46:55.0465035Z",
-  "notes": "ProphetKey 1.4.0 - Agency single-seat plan, agent token revocation, extension Origin pinning; self-signed preview; verify SHA256 and official source.",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVVlvSTd1cjFienZVUEhaL0txTkY1VnFUSzMyQjJOMDNCRmg4VHdESlFhaDFuUnZkOWFFTjBMakUybTEyUFlKejdzQkFHaVhYalR2UVV5VDJOWGk5UUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzUyMzUxCWZpbGU6UHJvcGhldEtleV8xLjQuMF94NjQtc2V0dXAuZXhlCkhaRlJHU3RZTVU2L2E3eUxVa2pVZHdQL2ticWVId1BPclJZNWE1MDViQmdRL2VLOEd3NURUcEl6QVdoYnNPUlFaYzZSdXhOQ1ZFbmdWYVpGaTdKYUFRPT0K",
+  "version": "1.5.0",
+  "pub_date": "2026-12-04T10:10:03.868817Z",
+  "notes": "ProphetKey 1.5.0 - automatic update prompts, verified full AppData backups, user-deferrable normal updates, hard gates for security/major releases.",
+  "mandatory": false,
+  "severity": "normal",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVVZRc1BPYUhDU1dveVk0eUM1dzdLTkFCNXllRFFITEcxcEFBM052c0FFMW03eEExck9Ea3B2eURlZjIxWlhpK3RUOVBud0dyYjV3aDVhb1AxY0REbndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzMjc0CWZpbGU6UHJvcGhldEtleV8xLjUuMF94NjQtc2V0dXAuZXhlClVXOWppMEdBU1pYaWlneHU3QUVkcFNuR2F1a0Z3M2dleXV1VTNYYjR0eUJlVmNrMG14Q0xLNTVTNGtDM1h6c0RYRXBkaEkyWWVSLzV1WFBrTzg1V0NnPT0K",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVVlvSTd1cjFienZVUEhaL0txTkY1VnFUSzMyQjJOMDNCRmg4VHdESlFhaDFuUnZkOWFFTjBMakUybTEyUFlKejdzQkFHaVhYalR2UVV5VDJOWGk5UUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzUyMzUxCWZpbGU6UHJvcGhldEtleV8xLjQuMF94NjQtc2V0dXAuZXhlCkhaRlJHU3RZTVU2L2E3eUxVa2pVZHdQL2ticWVId1BPclJZNWE1MDViQmdRL2VLOEd3NURUcEl6QVdoYnNPUlFaYzZSdXhOQ1ZFbmdWYVpGaTdKYUFRPT0K",
-      "url": "https://github.com/LBZ558/prophetkey-releases/releases/download/v1.4.0/ProphetKey_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVVZRc1BPYUhDU1dveVk0eUM1dzdLTkFCNXllRFFITEcxcEFBM052c0FFMW03eEExck9Ea3B2eURlZjIxWlhpK3RUOVBud0dyYjV3aDVhb1AxY0REbndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzMjc0CWZpbGU6UHJvcGhldEtleV8xLjUuMF94NjQtc2V0dXAuZXhlClVXOWppMEdBU1pYaWlneHU3QUVkcFNuR2F1a0Z3M2dleXV1VTNYYjR0eUJlVmNrMG14Q0xLNTVTNGtDM1h6c0RYRXBkaEkyWWVSLzV1WFBrTzg1V0NnPT0K",
+      "url": "https://github.com/LBZ558/prophetkey-releases/releases/download/v1.5.0/ProphetKey_1.5.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVVlvSTd1cjFienZVUEhaL0txTkY1VnFUSzMyQjJOMDNCRmg4VHdESlFhaDFuUnZkOWFFTjBMakUybTEyUFlKejdzQkFHaVhYalR2UVV5VDJOWGk5UUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzUyMzUxCWZpbGU6UHJvcGhldEtleV8xLjQuMF94NjQtc2V0dXAuZXhlCkhaRlJHU3RZTVU2L2E3eUxVa2pVZHdQL2ticWVId1BPclJZNWE1MDViQmdRL2VLOEd3NURUcEl6QVdoYnNPUlFaYzZSdXhOQ1ZFbmdWYVpGaTdKYUFRPT0K",
-      "url": "https://github.com/LBZ558/prophetkey-releases/releases/download/v1.4.0/ProphetKey_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVVZRc1BPYUhDU1dveVk0eUM1dzdLTkFCNXllRFFITEcxcEFBM052c0FFMW03eEExck9Ea3B2eURlZjIxWlhpK3RUOVBud0dyYjV3aDVhb1AxY0REbndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzMjc0CWZpbGU6UHJvcGhldEtleV8xLjUuMF94NjQtc2V0dXAuZXhlClVXOWppMEdBU1pYaWlneHU3QUVkcFNuR2F1a0Z3M2dleXV1VTNYYjR0eUJlVmNrMG14Q0xLNTVTNGtDM1h6c0RYRXBkaEkyWWVSLzV1WFBrTzg1V0NnPT0K",
+      "url": "https://github.com/LBZ558/prophetkey-releases/releases/download/v1.5.0/ProphetKey_1.5.0_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVWNUTVFEYUZvcGl3WjUzQ2ZBelIrTzUzZ0dWSXZJOEhGTnI0R1QwTU9hak1uVk9iaXVSSU1RamRsOW9vNFI2VGdCU0dpeE0vak9QWW9JVjh5Ym9mS1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzUyMzU2CWZpbGU6UHJvcGhldEtleV8xLjQuMF94NjRfZW4tVVMubXNpCkhGdm9iS3ZEendKVnNPK0F2NklwY0w5UmpTemIvRGlYUzhwYWZZNlErVzBhUXNjTmdhWkNpazVQYWNTR05WbXAxVDQxWnEwQWtVdG43QWNVTDBVeENRPT0K",
-      "url": "https://github.com/LBZ558/prophetkey-releases/releases/download/v1.4.0/ProphetKey_1.4.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV2tkYkpHbjdYVVpkZHAwOVpmZWxYTm5FdndPaWhmb0ZCSlEyNWg0MU8zczczNGNMdzVIYVV5MENOZkZiRXZ0MWRUaFQ4eFRrUUpSZU9UdXAxN2ZMMjBQK3dOWEtQeVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzMjgxCWZpbGU6UHJvcGhldEtleV8xLjUuMF94NjRfZW4tVVMubXNpClh0Z3pteDlCandCUWoxeCtlVnFmQUc0K201Rm9mZFNvQUEzL09jMFlKMXpOZ3B0YVIrcnB6VVJ0RzJzYk95QnBQNkMwUFllYzVZa1IwamJHZFNiaUNnPT0K",
+      "url": "https://github.com/LBZ558/prophetkey-releases/releases/download/v1.5.0/ProphetKey_1.5.0_x64_en-US.msi"
     }
   }
 }
